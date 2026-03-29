@@ -11,7 +11,7 @@ El sistema incluye:
 - Sistema de comentarios.
 
 ## Autor/a
-Constanza
+Connors
 
 ## URL del Repositorio GitHub
-[Reemplaza este texto con el link de tu repositorio al subirlo]
+(https://github.com/ConnorsSilverblue/proyecto-certificacion-m9.git)
